@@ -1,0 +1,10 @@
+{
+  "name": "BlockSpac Studio",
+  "description": "AI-directed 3D creative studio with a Three.js humanoid rig and natural-language scene engine.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
